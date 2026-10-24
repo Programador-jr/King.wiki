@@ -1,27 +1,27 @@
 # King Bot — Wiki
 
-Bem-vindo à documentação comunitária do King Bot. Este wiki reúne instruções práticas para instalar, configurar, operar e contribuir com o bot.
+Welcome to the King Bot community documentation. This wiki brings together practical guides for installing, configuring, operating, and contributing to the bot.
 
-## Comece aqui
+## Start here
 
-- [[Instalacao-e-configuracao|Instalação e configuração]] — requisitos, variáveis de ambiente, Discord OAuth e inicialização.
-- [[Musica-e-Lavalink|Música e Lavalink]] — configuração do áudio, reprodução e fila.
-- [[Comandos|Comandos]] — visão geral dos comandos disponíveis.
-- [[Dashboard-e-moderacao|Dashboard e moderação]] — painel web, automoderação e tickets.
-- [[Solucao-de-problemas|Solução de problemas]] — erros comuns e verificações.
-- [[Desenvolvimento|Desenvolvimento e contribuição]] — estrutura do código e fluxo de contribuição.
+- [[Installation and configuration]] — requirements, environment variables, Discord OAuth, and startup.
+- [[Music and Lavalink]] — audio setup, playback, and the queue.
+- [[Commands]] — an overview of available commands.
+- [[Dashboard and moderation]] — the web dashboard, automoderation, and tickets.
+- [[Troubleshooting]] — common errors and checks.
+- [[Development and contribution]] — code structure and contribution workflow.
 
-## Sobre o projeto
+## About the project
 
-King é um bot para Discord desenvolvido com Node.js e discord.js. Ele reúne música com Lavalink, moderação, automação, tickets e um dashboard web. Consulte também o [README em português](https://github.com/Programador-jr/King/blob/master/README-pt.md), o [README em inglês](https://github.com/Programador-jr/King/blob/master/README.md) e a [política de segurança](https://github.com/Programador-jr/King/blob/master/SECURITY.md).
+King is a Discord bot built with Node.js and discord.js. It brings together music with Lavalink, moderation, automation, tickets, and a web dashboard. See the [English README](https://github.com/Programador-jr/King/blob/master/README.md), the [Portuguese README](https://github.com/Programador-jr/King/blob/master/README-pt.md), and the [security policy](https://github.com/Programador-jr/King/blob/master/SECURITY.md).
 
-## Versão e compatibilidade
+## Version and compatibility
 
-- Versão atual do projeto: 6.1.0
-- Node.js: 22.12.0 ou superior
-- Banco de dados: MongoDB
-- Música: serviço Lavalink configurado à parte
+- Current project version: 6.1.0
+- Node.js: 22.12.0 or later
+- Database: MongoDB
+- Music: Lavalink service configured separately
 
-## Precisa de ajuda?
+## Need help?
 
-Abra uma [Issue](https://github.com/Programador-jr/King/issues) para relatar um problema ou consulte as [Discussões](https://github.com/Programador-jr/King/discussions) para dúvidas e ideias.
+Open a [GitHub issue](https://github.com/Programador-jr/King/issues) to report a problem, or visit [Discussions](https://github.com/Programador-jr/King/discussions) for questions and ideas.

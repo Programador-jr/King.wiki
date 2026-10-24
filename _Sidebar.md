@@ -1,9 +1,9 @@
-[Início](Home)
+[Home](Home)
 
-### Guia
-- [Instalação e configuração](Instalação-e-configuração)
-- [Música e Lavalink](Música-e-Lavalink)
-- [Comandos](Comandos)
-- [Dashboard e moderação](Dashboard-e-moderação)
-- [Solução de problemas](Solução-de-problemas)
-- [Desenvolvimento e contribuição](Desenvolvimento-e-contribuição)
+### Guide
+- [Installation and configuration](Installation-and-configuration)
+- [Music and Lavalink](Music-and-Lavalink)
+- [Commands](Commands)
+- [Dashboard and moderation](Dashboard-and-moderation)
+- [Troubleshooting](Troubleshooting)
+- [Development and contribution](Development-and-contribution)
